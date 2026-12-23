@@ -7,7 +7,7 @@ services:
       - unifi:/data
 
   mongodb:
-    image: 'bitnami/mongodb:4.4'  # later requires AVX instructions
+    image: 'bitnamilegacy/mongodb:4.4'  # later requires AVX instructions
     # https://github.com/bitnami/containers/blob/main/bitnami/mongodb/README.md#environment-variables
     environment:
       MONGODB_ROOT_PASSWORD: test

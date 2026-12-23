@@ -7,5 +7,14 @@
   "enabledManagers": [
     "dockerfile",
     "custom.regex"
-  ]
+  ],
+  "customDatasources": {
+    "unifi-network-application": {
+      "defaultRegistryUrlTemplate": "https://download.svc.ui.com/v1/software-downloads",
+      "format": "json",
+      "transformTemplates": [
+        "{\"releases\": [downloads[$match(name, /^UniFi Network Application .* for Debian\\/Ubuntu$/)].{\"version\": version, \"releaseTimestamp\": date_published, \"changelogUrl\": release_notes_url}]}"
+      ]
+    }
+  }
 }

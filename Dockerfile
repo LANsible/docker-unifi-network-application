@@ -1,5 +1,5 @@
 FROM amazoncorretto:25.0.5-alpine@sha256:1124f698f69d2185828dbd1a1ebeb9aee21884ac64bed7af3deeafd20b21a9dc
-# renovate: datasource=docker depName=unifi-network-application packageName=linuxserver/unifi-network-application
+# renovate: datasource=custom.unifi-network-application depName=unifi-network-application
 ENV UNIFI_VERSION=10.6.109
 
 RUN wget -qO- dl.ui.com/unifi/$UNIFI_VERSION/UniFi.unix.zip | unzip - && \
